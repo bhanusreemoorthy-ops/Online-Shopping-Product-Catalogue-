@@ -52,31 +52,31 @@
         <div class="card">
             <h3>Sunscreen</h3>
             <p>Price: ₹350</p>
-            <button>Buy Now</button>
+            <button onclick="location.href='buy.html'">Buy Now</button>
         </div>
 
         <div class="card">
             <h3>Foundation</h3>
             <p>Price: ₹550</p>
-            <button>Buy Now</button>
+            <button onclick="location.href='buy.html'">Buy Now</button>
         </div>
 
         <div class="card">
             <h3>Lipstick</h3>
             <p>Price: ₹250</p>
-            <button>Buy Now</button>
+            <button onclick="location.href='buy.html'">Buy Now</button>
         </div>
 
         <div class="card">
             <h3>Moisturizer</h3>
             <p>Price: ₹300</p>
-            <button>Buy Now</button>
+            <button onclick="location.href='buy.html'">Buy Now</button>
         </div>
 
         <div class="card">
             <h3>Face Wash</h3>
             <p>Price: ₹200</p>
-            <button>Buy Now</button>
+            <button onclick="location.href='buy.html'">Buy Now</button>
         </div>
 
     </div>
