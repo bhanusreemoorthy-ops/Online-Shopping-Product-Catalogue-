@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beauty Shop</title>
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+        }
+
+        h1 {
+            background-color: #e75480;
+            color: white;
+            padding: 25px;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 200px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #e75480;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>BEAUTY SHOP</h1>
+
+    <h2>Online Beauty Products Catalogue</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>Sunscreen</h3>
+            <p>Price: ₹350</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Foundation</h3>
+            <p>Price: ₹550</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Lipstick</h3>
+            <p>Price: ₹250</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Moisturizer</h3>
+            <p>Price: ₹300</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Face Wash</h3>
+            <p>Price: ₹200</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
