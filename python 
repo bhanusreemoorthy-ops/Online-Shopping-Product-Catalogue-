@@ -1,0 +1,44 @@
+import sqlite3
+
+# Connect to database
+con = sqlite3.connect("beauty.db")
+
+# Create table
+con.execute("""
+CREATE TABLE IF NOT EXISTS products (
+    id INTEGER PRIMARY KEY,
+    name TEXT,
+    price INTEGER
+)
+""")
+
+# Insert products
+products = [
+    (1, "Sunscreen", 350),
+    (2, "Foundation", 550),
+    (3, "Lipstick", 250),
+    (4, "Moisturizer", 300),
+    (5, "Face Wash", 200)
+]
+
+con.executemany(
+    "INSERT OR IGNORE INTO products VALUES (?, ?, ?)",
+    products
+)
+
+con.commit()
+
+# Display products
+data = con.execute("SELECT * FROM products")
+
+print("BEAUTY PRODUCTS CATALOGUE")
+print("-------------------------")
+
+for row in data:
+    print("ID:", row[0])
+    print("Product:", row[1])
+    print("Price: Rs.", row[2])
+    print("-------------------------")
+
+# Close database
+con.close()
